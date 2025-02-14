@@ -1,0 +1,345 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Landing page container */
+.landing-page {
+  height: 100vh;
+  background: linear-gradient(135deg, #ece2d1 100%, #d0c5af 100%);
+  padding: 2rem;
+  font-family: 'Inter', sans-serif;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Background images */
+.background-images {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.top-right-image {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 300px;
+  height: auto;
+  object-fit: contain;
+}
+
+.bottom-left-image {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 300px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Main content */
+.content {
+  max-width: 100vh;
+  margin: 0 auto;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+  padding-bottom: 80px;
+}
+
+/* Typography */
+h1 {
+  font-size: 50px;
+  font-weight: 700;
+  line-height: 60px;
+  align-content: center;
+  color: #1e3648;
+  margin-bottom: 50px;
+}
+
+h2 {
+  font-size: 2rem;
+  color: #1e3648;
+  margin-bottom: 2rem;
+}
+
+p {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 32px;
+  color: #555555;
+  max-width: 800px;
+  margin: 0 auto 2rem;
+}
+
+/* Form section */
+.form-section {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  padding: 0 1rem;
+}
+
+input {
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  border: 1px solid #d9d9df;
+  width: 300px;
+  font-size: 1rem;
+}
+
+button {
+  padding: 1rem 2rem;
+  background: #1F3648;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #2a4a64;
+}
+
+.device-showcase {
+  position: relative;
+  height: auto;
+  max-height: calc(100vh - 450px);
+  margin: 2rem auto; 
+  overflow: hidden;
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+  width: 100%;
+}
+
+.phone {
+  width: auto;
+  height: 100%;
+  max-height: 450px;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+/* Footer */
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 2;
+  background: transparent;
+}
+
+.footer-left {
+  position: absolute;
+  bottom: 1rem;
+  left: 1rem;
+}
+
+.footer-right {
+  position: absolute;
+  bottom: 1rem;
+  right: 1rem;
+}
+
+footer p {
+  margin: 0;
+  font-size: 14px;
+  color: #555555;
+}
+
+.social-links {
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+}
+
+.social-links a {
+  color: #2d4a8a;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+  color: #1F3648;
+}
+
+/* Collaboration section */
+.collaboration {
+  margin: 2rem 0;
+}
+
+.collaboration a {
+  color: #1F3648;
+  text-decoration: underline;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.collaboration a:hover {
+  color: #2d4a8a;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .landing-page {
+    height: 100vh;
+    padding: 1rem;
+  }
+
+  .content {
+    padding-bottom: 80px;
+  }
+
+  .top-right-image,
+  .bottom-left-image {
+    width: 120px;
+  }
+
+  .form-section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  input {
+    width: 100%;
+    max-width: 280px;
+    padding: 0.8rem 1.5rem;
+  }
+
+  button {
+    width: 100%;
+    max-width: 280px;
+    padding: 0.8rem 1.5rem;
+  }
+
+  h1 {
+    font-size: 32px;
+    line-height: 40px;
+    margin-bottom: 30px;
+    padding: 0 1rem;
+  }
+
+  p {
+    font-size: 14px;
+    line-height: 24px;
+    padding: 0 1rem;
+  }
+
+  .phone {
+    max-height: 300px;
+    width: 100%;
+    height: auto;
+    display:block;
+  }
+
+  .device-showcase {
+    max-height: calc(100vh - 500px);
+    margin: 1rem 0;
+    padding: 0 1rem;
+  }
+
+  .footer-left {
+    left: 0.5rem;
+    bottom: 0.5rem;
+  }
+
+  .footer-right {
+    right: 0.5rem;
+    bottom: 0.5rem;
+  }
+
+  footer p {
+    font-size: 12px;
+  }
+
+  .social-links {
+    gap: 1rem;
+  }
+
+  .social-links a {
+    font-size: 12px;
+  }
+}
+
+/* Very small screens */
+@media (max-width: 360px) {
+  h1 {
+    font-size: 28px;
+    line-height: 36px;
+  }
+
+  .phone {
+    max-height: 250px;
+    width: 90%;
+    margin: 0 auto;
+  }
+
+  .footer-left p {
+    font-size: 11px;
+  }
+
+  .social-links a {
+    font-size: 11px;
+  }
+
+  .form-section input,
+  .form-section button {
+    max-width: 240px;
+  }
+}
+
+/* Landscape mode */
+@media (max-height: 600px) {
+  .device-showcase {
+    max-height: calc(100vh - 400px);
+  }
+
+  .phone {
+    max-height: 200px;
+    width: auto;
+  }
+
+  h1 {
+    font-size: 28px;
+    line-height: 34px;
+    margin-bottom: 20px;
+  }
+
+  p {
+    margin-bottom: 1rem;
+  }
+}
+
+/* Ensure content stays within viewport on very tall screens */
+@media (min-height: 1000px) {
+  .device-showcase {
+    max-height: calc(100vh - 600px);
+  }
+
+  .phone {
+    max-height: 500px;
+  }
+}
